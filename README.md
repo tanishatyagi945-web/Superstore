@@ -24,7 +24,7 @@ The tables are connected by one-to-many relationships from each lookup table to 
 
 ## Key findings
 - Total sales of **2.30M** and profit of **286.40K**, a margin of **12.47%**.
-- **Tables** is the only sub-category losing money at scale (about **-17.7K**).
+- **Tables** lose the most (about **-17.7K**), and **Bookcases** also lose money (about **-3.5K**).
 - **Central** has the weakest margin (**7.9%**), against **14.9%** in West.
 - **Furniture** brings in high sales but only a **2.5%** margin.
 - Filtering to **South** gives 391.72K sales and 46.75K profit, which match the pivot table.
